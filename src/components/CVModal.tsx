@@ -47,12 +47,13 @@ export const CVModal: React.FC<CVModalProps> = ({ isOpen, onClose }) => {
             </button>
 
             <a
-              href="./Jessica_Dangol_Resume.pdf"
-              download="Jessica_Dangol_Resume.pdf"
+              href="/assets/aistudio/Jessica_UI_UX_Resume_d403f604.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-[#FEE282] hover:bg-[#FCD34D] text-xs font-semibold text-slate-900 transition-colors shadow-2xs"
             >
               <Download className="w-3.5 h-3.5" />
-              <span>Download File</span>
+              <span>Open Resume PDF</span>
             </a>
 
             <button

@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, Download } from 'lucide-react';
+import { Menu, X, ExternalLink } from 'lucide-react';
 
 interface NavbarProps {
   activeSection: string;
@@ -93,27 +93,29 @@ export const Navbar: React.FC<NavbarProps> = ({
           })}
         </nav>
 
-        {/* Right: Download CV Action Button */}
+        {/* Right: View Resume Action Button */}
         <div className="hidden sm:flex items-center gap-3 shrink-0">
           <a
-            href="./Jessica_Dangol_Resume.pdf"
-            download="Jessica_Dangol_Resume.pdf"
+            href="/assets/aistudio/Jessica_UI_UX_Resume_d403f604.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-2.5 rounded-full text-sm font-semibold text-slate-900 bg-[#FEE282] hover:bg-[#FCD34D] transition-all duration-200 shadow-xs hover:shadow-sm cursor-pointer active:scale-98"
           >
-            <Download className="w-4 h-4" />
-            <span>Download CV</span>
+            <span>View Resume</span>
+            <ExternalLink className="w-4 h-4" />
           </a>
         </div>
 
         {/* Mobile Menu Hamburger */}
         <div className="flex md:hidden items-center gap-2">
           <a
-            href="./Jessica_Dangol_Resume.pdf"
-            download="Jessica_Dangol_Resume.pdf"
+            href="/assets/aistudio/Jessica_UI_UX_Resume_d403f604.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
             className="sm:hidden inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold text-slate-900 bg-[#FEE282] hover:bg-[#FCD34D] transition-colors"
           >
-            <Download className="w-3.5 h-3.5" />
-            <span>CV</span>
+            <span>Resume</span>
+            <ExternalLink className="w-3.5 h-3.5" />
           </a>
 
           <button
@@ -144,13 +146,14 @@ export const Navbar: React.FC<NavbarProps> = ({
           ))}
           <div className="pt-2 border-t border-slate-100">
             <a
-              href="./Jessica_Dangol_Resume.pdf"
-              download="Jessica_Dangol_Resume.pdf"
+              href="https://drive.google.com/file/d/1P5xZqbCvafyWXXFt7UOPd9UR88IMhkDQ/view"
+              target="_blank"
+              rel="noopener noreferrer"
               onClick={() => setMobileMenuOpen(false)}
               className="w-full flex items-center justify-center gap-2 px-4 py-2.5 rounded-full text-sm font-semibold text-slate-900 bg-[#FEE282] hover:bg-[#FCD34D] transition-colors"
             >
-              <Download className="w-4 h-4" />
-              <span>Download CV</span>
+              <span>View Resume</span>
+              <ExternalLink className="w-4 h-4" />
             </a>
           </div>
         </div>

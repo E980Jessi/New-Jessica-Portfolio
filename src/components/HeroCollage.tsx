@@ -43,19 +43,18 @@ export const HeroCollage: React.FC<HeroCollageProps> = () => {
   };
 
   const workItems = [
-    'UI/UX & Digital Product Design',
-    'SaaS & CX Flow Intelligence (Watobu)',
-    'Design Systems & Token Architecture',
-    'Mobile Apps & Bilingual Platforms (Nihongo Nepal)',
-    'Interactive Prototyping & Micro-interactions',
-    'FinTech & Onboarding Flows (Foundery USA)',
+    'Designing experiences',
+    'Exploring new ideas',
+    'Watching Netflix',
+    'Learning something new',
+    'Making endless playlists',
   ];
 
   const toolkitItems = [
-    'Rhode lip tint & field notebook',
-    'Retro digicam & wired earphones',
-    'Embroidered craft patches & pins',
-    'NewJeans playlist on repeat',
+    'Lip balm',
+    'earphones',
+    'sunglasses',
+    'digital camera',
   ];
 
   return (
@@ -100,17 +99,14 @@ export const HeroCollage: React.FC<HeroCollageProps> = () => {
               />
             </div>
 
-            {/* List of Work I Do - Rendered at z-50 strictly over the camera asset */}
+            {/* Things I do with my laptop - Rendered at z-50 strictly over the camera asset */}
             {isHoveringLaptop && (
               <div 
-                className="absolute right-0 top-full mt-2 w-72 sm:w-84 bg-white/98 backdrop-blur-xl border border-slate-200/90 rounded-2xl p-4 shadow-2xl z-50 text-xs animate-in fade-in zoom-in-95 pointer-events-auto"
+                className="absolute right-0 top-full mt-2 w-64 sm:w-72 bg-white/98 backdrop-blur-xl border border-slate-200/90 rounded-2xl p-4 shadow-2xl z-50 text-xs animate-in fade-in zoom-in-95 pointer-events-auto"
               >
-                <div className="flex items-center justify-between border-b border-slate-100 pb-2 mb-2.5">
+                <div className="border-b border-slate-100 pb-2 mb-2.5">
                   <span className="font-serif-display font-semibold text-slate-950 text-sm">
-                    What I Do · Scope of Work
-                  </span>
-                  <span className="text-[10px] font-sans text-amber-700 bg-amber-50 px-2 py-0.5 rounded-full font-semibold">
-                    Jessica Dangol
+                    Things I do with my laptop ☕
                   </span>
                 </div>
 
@@ -121,11 +117,6 @@ export const HeroCollage: React.FC<HeroCollageProps> = () => {
                       <span className="font-normal text-[11px] sm:text-xs">{item}</span>
                     </div>
                   ))}
-                </div>
-
-                <div className="mt-3 pt-2 border-t border-slate-100 flex items-center justify-between text-[10px] text-slate-400 font-sans">
-                  <span>Available for 2026 roles</span>
-                  <span>Kathmandu, Nepal</span>
                 </div>
               </div>
             )}
@@ -243,24 +234,21 @@ export const HeroCollage: React.FC<HeroCollageProps> = () => {
               />
             </div>
 
-            {/* Everyday Design Toolkit List - Visible ONLY while hovering */}
+            {/* What's in Jessica's pocket? - Visible ONLY while hovering */}
             {isHoveringPocket && (
               <div 
-                className="absolute left-0 bottom-full mb-3 w-56 sm:w-60 bg-white/95 backdrop-blur-md border border-slate-200 rounded-2xl p-3.5 shadow-2xl z-40 text-xs animate-in fade-in pointer-events-none font-sans"
+                className="absolute left-0 bottom-full mb-3 w-56 sm:w-64 bg-white/98 backdrop-blur-xl border border-slate-200/90 rounded-2xl p-4 shadow-2xl z-40 text-xs animate-in fade-in pointer-events-none font-sans"
               >
-                <div className="font-semibold text-slate-900 mb-1 flex items-center justify-between font-sans">
-                  <span>Everyday Design Toolkit</span>
-                  <span className="text-[10px] font-sans text-amber-700 bg-amber-50 px-1.5 py-0.5 rounded font-semibold">
-                    Pocket
+                <div className="border-b border-slate-100 pb-2 mb-2.5">
+                  <span className="font-serif-display font-semibold text-slate-950 text-sm">
+                    What's in Jessica's pocket?
                   </span>
                 </div>
-                <p className="text-slate-600 text-[11px] leading-relaxed mb-2 font-light">
-                  What Jessica carries to explore and simplify:
-                </p>
-                <div className="space-y-1 text-[11px] text-slate-700">
+                <div className="space-y-1.5">
                   {toolkitItems.map((item, idx) => (
-                    <div key={idx} className="flex items-center gap-1.5">
-                      <span className="text-amber-500 font-bold">✦</span> {item}
+                    <div key={idx} className="flex items-start gap-2 text-slate-700 leading-snug">
+                      <span className="text-amber-500 text-xs mt-0.5">✦</span>
+                      <span className="font-normal text-[11px] sm:text-xs">{item}</span>
                     </div>
                   ))}
                 </div>

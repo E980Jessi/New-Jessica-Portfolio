@@ -1,6 +1,7 @@
 export interface Project {
   id: string;
   title: string;
+  caseStudyTitle?: string;
   subtitle: string;
   category: 'Product Design' | 'Brand & Systems' | 'Creative Tech' | 'Physical & Print';
   year: string;
@@ -14,6 +15,7 @@ export interface Project {
   tags: string[];
   coverColor: string;
   url?: string;
+  caseStudyUrl?: string;
   coverImage?: string;
   metrics: { label: string; value: string }[];
   deliverables: string[];
@@ -31,12 +33,14 @@ export const PROJECTS_DATA: Project[] = [
   {
     id: 'watobu',
     title: 'Watobu',
+    caseStudyTitle: 'Watobu: Rethinking Feature Discovery for Product Teams',
     subtitle: 'SaaS & CX Product Flow Intelligence Platform',
     category: 'Product Design',
     year: '2025',
     client: 'Watobu Inc.',
     role: 'UI/UX Designer',
     url: 'https://watobu.com/',
+    caseStudyUrl: 'https://app.notion.com/p/Watobu-Rethinking-Feature-Discovery-for-Product-Teams-42ab698d32028042ba33d68bbff72f14?source=copy_link',
     description: 'A structured UX teardown and feature reference platform cataloging real product flows from 150+ SaaS applications to supercharge design and discovery.',
     fullOverview: 'Watobu addresses the painful workflow product teams face when benchmarking customer experience features: creating dozens of trial accounts, capturing disjointed screenshots, and losing contextual rationale. We designed an annotated, search-first design intelligence library with interactive step-by-step product walkthroughs, tagging taxonomies, and cross-application pattern comparison.',
     problem: 'Designers and product leaders waste hundreds of hours setting up fake trials and stitching together static screenshots that fail to explain how complex omnichannel, telephony, and AI customer flows actually behave.',
@@ -55,12 +59,14 @@ export const PROJECTS_DATA: Project[] = [
   {
     id: 'nihongo-nepal',
     title: 'Nihongo Nepal',
+    caseStudyTitle: 'Nihongo Nepal: Bridging the Gap Between Learning and Speaking Japanese',
     subtitle: 'Japanese Language Learning & Partner Institute Platform',
-    category: 'Brand & Systems',
-    year: '2024',
+    category: 'Product Design',
+    year: '2026',
     client: 'Nihongo Nepal',
     role: 'UI/UX & Mobile App Designer',
     url: 'https://nihongonepal.com/',
+    caseStudyUrl: 'https://app.notion.com/p/Nihongo-Nepal-Bridging-the-Gap-Between-Learning-and-Speaking-Japanese-42cb698d320280a78e68cb9e3a723e3e?source=copy_link',
     description: 'A comprehensive educational ecosystem bridging classroom teaching at partner institutes with mobile study tools for JLPT and NAT test candidates in Nepal.',
     fullOverview: 'Nihongo Nepal was crafted to empower students across Nepal preparing for Japanese language certification and career journeys. Integrating curriculum tracking, kana/kanji flashcards, vocabulary audio pronunciation, and real-time institute mock exams into an unhurried, clean study interface.',
     problem: 'Language institutes in Nepal relied on scattered paper handouts and generic global apps that failed to map to local curriculum paces and localized test requirements.',
@@ -78,12 +84,14 @@ export const PROJECTS_DATA: Project[] = [
   {
     id: 'foundery-usa',
     title: 'Foundery USA',
+    caseStudyTitle: 'FounderyUSA: Understanding the Business Behind the Design',
     subtitle: 'U.S. Company Formation & Compliance Platform for Global Founders',
-    category: 'Creative Tech',
-    year: '2024',
+    category: 'Product Design',
+    year: '2026',
     client: 'Foundery USA',
     role: 'UI/UX Designer',
     url: 'https://founderyusa.com/',
+    caseStudyUrl: 'https://app.notion.com/p/FounderyUSA-Understanding-the-Business-Behind-the-Design-42cb698d32028028bcffe6592559511e?source=copy_link',
     description: 'Streamlined end-to-end incorporation, registered agent compliance, EIN/ITIN acquisition, and U.S. business banking for international entrepreneurs.',
     fullOverview: 'Global entrepreneurs launching international startups face a labyrinth of US state corporate filings, IRS compliance, and cross-border banking restrictions. Foundery USA simplifies this into a clear, guided 4-step wizard that removes legal ambiguity and accelerates time-to-market.',
     problem: 'Traditional registered agents and incorporation services offer opaque pricing, intimidating legal jargon, and slow paperwork cycles that alienate non-US founders.',
