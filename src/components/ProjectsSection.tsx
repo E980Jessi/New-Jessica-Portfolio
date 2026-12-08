@@ -290,6 +290,33 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
           ))}
         </div>
 
+        {/* Graphic & Marketing Design Editorial Frame */}
+        <div className="mt-14 sm:mt-20 lg:mt-24 bg-white rounded-3xl p-7 sm:p-10 lg:p-12 border border-slate-200/90 shadow-[0_20px_50px_-14px_rgba(15,23,42,0.12)] flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6 lg:gap-12">
+          <div className="max-w-2xl space-y-3.5 sm:space-y-4">
+            <h3 className="text-xl sm:text-3xl lg:text-[32px] font-serif-display font-medium text-slate-950 leading-snug tracking-tight">
+              Beyond Product Design — Graphic &amp; Marketing Design
+            </h3>
+            <p
+              style={{ lineHeight: '26px', fontWeight: 'normal' }}
+              className="text-sm sm:text-base text-slate-600 leading-[26px] font-normal font-sans"
+            >
+              Alongside designing digital product experiences, I create visual content that helps businesses communicate their products, maintain brand consistency, and engage their audiences.
+            </p>
+          </div>
+
+          <div className="shrink-0">
+            <a
+              href="https://pin.it/6jGEQRJjR"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-medium text-white bg-slate-950 hover:bg-slate-800 transition-all duration-200 shadow-xs hover:shadow-sm active:scale-98 whitespace-nowrap"
+            >
+              <span>Explore Graphic Design Gallery</span>
+              <ArrowUpRight className="w-4 h-4" />
+            </a>
+          </div>
+        </div>
+
       </div>
     </section>
   );
